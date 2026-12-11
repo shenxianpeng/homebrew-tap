@@ -1,6 +1,6 @@
 cask "keelhaven" do
-  version "0.9.3"
-  sha256 "d946d7afd335ee90888e78f7160b44bd9e722c94e590f4a8d7c4c3f2c6b46636"
+  version "0.9.4"
+  sha256 "9f4250a87ddad47545745689c119512a8440d928e7442344e7d0645581841e60"
 
   url "https://github.com/shenxianpeng/keelhaven/releases/download/v#{version}/Keelhaven-#{version}.dmg",
       verified: "github.com/shenxianpeng/keelhaven/"
